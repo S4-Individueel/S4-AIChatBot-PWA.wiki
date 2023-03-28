@@ -1,4 +1,4 @@
-# Welcome to the Setup NEXT.js PWA with TypeScript research!
+# Welcome to the OpenAI Chat Bot PWA with TypeScript research!
 
 ## Why am I working on this project?
 For more school education I choose as specialization the "Smart mobile" route. In this semester we need create one individual project per 4 weeks so one Android, one IOS and one PWA / hybrid app. To determine the project case when spun a wheel with numbers on it and the number was a project we needed to make.
